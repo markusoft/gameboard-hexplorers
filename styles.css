@@ -33,3 +33,5 @@ dialog{border:1px solid #64c5db;background:var(--deep);color:var(--app-white);ma
 .section-dark a:focus-visible,.header a:focus-visible{outline-color:var(--gold)}
 
 .screen-covers{padding-bottom:2rem}.cover-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.75rem,4vw,3rem)}.cover-card{min-width:0;text-align:center;background:#d8eff7;border:1px solid var(--line);border-radius:1rem;padding:clamp(.65rem,3vw,2rem)}.cover-card .phone{margin:auto;width:min(100%,240px)}.cover-card figcaption{margin-top:.8rem;font-weight:700}
+
+.play-badge{display:inline-block;margin-top:8px}.play-badge img{display:block;width:156px;height:auto}
