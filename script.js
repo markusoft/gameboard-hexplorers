@@ -1,7 +1,7 @@
 'use strict';
 const artwork = {
   cartoon: { name: 'Cartoon', description: 'Soft painted textures and warm, rounded details. A welcoming place to start your next game.', free: true },
-  'hand-drawn': { name: 'Hand Drawn', description: 'Bold ink outlines and gentle pencil textures, with the charm of a board drawn by hand.', free: true },
+  fantasy: { name: 'Fantasy', description: 'Explore Starwood forests, Cloudsilk meadows, and Runestone mountains. Dragons and Skiffs carry you across the island.', free: true, terrain: ['Cloudsilk meadow', 'Fodder fields', 'Runestone mountains'] },
   drawing: { name: 'Kids Drawing', description: 'Simple shapes, cheerful colors and playful drawings. A lighter look for your island.', free: true },
   kingdom: { name: 'Kingdom', description: 'Rich painted countryside, mountain ranges and little details for an island full of character.', free: false },
   '3d': { name: '3D', description: 'Forests and mountains with a miniature, tabletop feel. A different perspective on the same island.', free: false }
@@ -17,13 +17,13 @@ function selectArtwork(tab, focus = false) {
   document.querySelector('#art-access').textContent = style.free ? 'Included in Free & Full' : 'Included in Full';
   const screenshot = `assets/android-builder-${key}.png`;
   const image = document.querySelector('#art-image');
-  image.src = screenshot; image.alt = `${style.name} Small Island in the Android map builder`;
+  image.src = screenshot; image.alt = `${style.name} artwork in the Android Map Builder`;
   const preview = document.querySelector('#art-preview');
   preview.dataset.preview = screenshot; preview.dataset.caption = `Small Island map builder · ${style.name} artwork`;
   preview.setAttribute('aria-label', `Enlarge ${style.name} artwork screenshot`);
   document.querySelectorAll('#tile-samples img').forEach((tile, index) => {
     tile.src = `assets/${key}-${['cloth-1', 'hay-1', 'stone-1'][index]}.webp`;
-    tile.alt = `${style.name} ${['pasture', 'fields', 'mountains'][index]}`;
+    tile.alt = `${style.name} ${(style.terrain || ['pasture', 'fields', 'mountains'])[index]}`;
   });
   if (focus) tab.focus({ preventScroll: true });
 }
