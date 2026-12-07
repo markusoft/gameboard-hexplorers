@@ -1,7 +1,7 @@
 'use strict';
 const artwork = {
   cartoon: { name: 'Cartoon', description: 'Soft painted textures and warm, rounded details. A welcoming place to start your next game.', free: true },
-  fantasy: { name: 'Fantasy', description: 'Explore Starwood forests, Cloudsilk meadows, and Runestone mountains. Dragons and Skiffs carry you across the island.', free: true, samples: [['logs-1', 'Starwood forest'], ['donkey-1', 'Dragon roost'], ['stone-1', 'Runestone mountains']] },
+  fantasy: { name: 'Fantasy', description: 'Explore Starwood forests, Cloudsilk meadows, and Runestone mountains. Dragons and Skiffs carry you across the island.', free: true, samples: [['logs-1', 'Starwood forest'], ['donkey-1', 'Dragon roost'], ['crystal-cavern-1', 'Crystal Cavern']] },
   drawing: { name: 'Kids Drawing', description: 'Simple shapes, cheerful colors and playful drawings. A lighter look for your island.', free: true },
   kingdom: { name: 'Kingdom', description: 'Rich painted countryside, mountain ranges and little details for an island full of character.', free: false },
   '3d': { name: '3D', description: 'Forests and mountains with a miniature, tabletop feel. A different perspective on the same island.', free: false }
