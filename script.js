@@ -15,7 +15,8 @@ function selectArtwork(tab, focus = false) {
   document.querySelector('#art-name').textContent = style.name;
   document.querySelector('#art-description').textContent = style.description;
   document.querySelector('#art-access').textContent = style.free ? 'Included in Free & Full' : 'Included in Full';
-  const screenshot = `assets/android-builder-${key}.png`;
+  let screenshot = `assets/android-builder-${key}.png`;
+  if (key === 'fantasy') screenshot += '?v=20261207';
   const image = document.querySelector('#art-image');
   image.src = screenshot; image.alt = `${style.name} artwork in the Android Map Builder`;
   const preview = document.querySelector('#art-preview');
