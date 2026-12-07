@@ -16,7 +16,7 @@ function selectArtwork(tab, focus = false) {
   document.querySelector('#art-description').textContent = style.description;
   document.querySelector('#art-access').textContent = style.free ? 'Included in Free & Full' : 'Included in Full';
   let screenshot = `assets/android-builder-${key}.png`;
-  if (key === 'fantasy') screenshot += '?v=20261207';
+  if (key === 'fantasy') screenshot += '?v=tiles-20261207';
   const image = document.querySelector('#art-image');
   image.src = screenshot; image.alt = `${style.name} artwork in the Android Map Builder`;
   const preview = document.querySelector('#art-preview');
@@ -24,6 +24,7 @@ function selectArtwork(tab, focus = false) {
   preview.setAttribute('aria-label', `Enlarge ${style.name} artwork screenshot`);
   document.querySelectorAll('#tile-samples img').forEach((tile, index) => {
     tile.src = `assets/${key}-${['cloth-1', 'hay-1', 'stone-1'][index]}.webp`;
+    if (key === 'fantasy') tile.src += '?v=tiles-20261207';
     tile.alt = `${style.name} ${(style.terrain || ['pasture', 'fields', 'mountains'])[index]}`;
   });
   if (focus) tab.focus({ preventScroll: true });
