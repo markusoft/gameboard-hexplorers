@@ -35,3 +35,12 @@ dialog{border:1px solid #64c5db;background:var(--deep);color:var(--app-white);ma
 .screen-covers{padding-bottom:2rem}.cover-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.75rem,4vw,3rem)}.cover-card{min-width:0;text-align:center;background:#d8eff7;border:1px solid var(--line);border-radius:1rem;padding:clamp(.65rem,3vw,2rem)}.cover-card .phone{margin:auto;width:min(100%,240px)}.cover-card figcaption{margin-top:.8rem;font-weight:700}
 
 .play-badge{display:inline-block;margin-top:8px}.play-badge img{display:block;width:156px;height:auto}
+
+.guide-links{display:flex;gap:.75rem;flex-wrap:wrap;margin:1.5rem 0 2rem}
+.guide-links a{background:#d8eff7;border:1px solid var(--line);border-radius:.6rem;padding:.65rem 1rem;font-weight:700}
+.guide-page section{padding-bottom:1rem;border-bottom:1px solid var(--line);scroll-margin-top:1rem}
+.guide-rules{padding-inline-start:1.4rem}
+.guide-rules li{margin-bottom:.9rem}
+.guide-image{margin:1rem 0;background:var(--deep);color:#f3fbff;border-radius:.7rem;overflow:hidden}
+.guide-image summary{padding:.9rem 1rem;cursor:pointer;font-weight:700}
+.guide-image img{display:block;width:100%;height:auto}
